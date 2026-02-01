@@ -1,1 +1,13 @@
-# Super-Repositorii-AAA
+{
+  "homepage": "https://www.curseforge.com/minecraft/mc-mods/ripples-of-the-past",
+  "1.16.5": {
+    "0.1.0": "First publicly released version!",
+    "0.2.0": "Stand progression and combat reworks, Resolve mechanic, Various tweaks, fixes and improvements",
+    "0.2.1": "Added Crazy Diamond",
+    "2.2.2": "2023 April Fools version, adding 26 new hastily made Stands of the worst quality imaginable. Was only uploaded on the Discord server, and to be honest, it's better to consign it to oblivion"
+  },
+  "promos": {
+    "1.18.2-latest": "0.2.2-pre3",
+    "1.18.2-recommended": "0.2.1"
+  }
+}
